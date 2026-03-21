@@ -1,0 +1,47 @@
+# AI File Organiser Configuration
+
+scan:
+  # Directories to scan for files
+  root_directories:
+    - "C:\\Users\\subh1\\Documents"
+    - "C:\\Users\\subh1\\Pictures"
+    - "C:\\Users\\subh1\\Downloads"
+    - "C:\\Users\\subh1\\OneDrive"
+
+  # Directories to explicitly ignore
+  exclusion_patterns:
+    - "C:\\Windows"
+    - "C:\\Program Files"
+    - "C:\\Program Files (x86)"
+    - "*\\AppData\\Local\\*"
+    - "node_modules"
+    - ".git"
+    - "site-packages"
+    - ".lnk"
+    - ".tmp"
+    
+
+  # Minimum file size to process in bytes (default 1KB)
+  min_file_size_bytes: 1024
+
+models:
+  # LLM Engine URL (default local Ollama)
+  ollama_base_url: "http://localhost:11434"
+  
+  # Text completion and reasoning
+  text_llm: "qwen3.5:4b"
+  
+  # Embedding generation
+  embedding_model: "bge-m3"
+  
+  # Image captioning
+  vision_vlm: "qwen3-vl:2b"
+
+backup:
+  # Default backup destination path
+  default_destination_path: "D:\\AI_File_Organiser_Backup"
+
+scheduler:
+  # Whether the periodic monitor should run scheduled tasks
+  enabled: true
+  interval_days: 7
